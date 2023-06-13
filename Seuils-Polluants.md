@@ -1,5 +1,3 @@
-## Seuils polluants (mesure)
-
 |PM1 & pm2.5 | Message | couleur  | 
 |---|---|---|
 |  <10 μg/m3 |  BON | VERT  |
