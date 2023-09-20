@@ -1,1 +1,3 @@
-Welcome to the ModuleAir_V2.1 wiki!
+# Module Air V2 - Notes Techniques
+
+![MacDown logo](http://www.moduleair.fr/img/logoModuleAirColor_long.png)
