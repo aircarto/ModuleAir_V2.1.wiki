@@ -18,3 +18,5 @@ Lorsque l'on build pour la première fois:
 
 1. Vérifier que dans la biblio PxMatrix.h tous les `SPI` soient remplacé par des `SPI_H`
 2. Copier le contenu de `Fonts/glcfont_mod.c` dans `.pio/libdeps/esp32dev/Adafruit GFX Library/glcdfont.c`
+
+Utiliser la commande `xcopy C:\Users\Paul\code_local\ModuleAir_V2.1\Fonts\glcdfont_mod.c C:\Users\Paul\code_local\ModuleAir_V2.1\.pio\libdeps\esp32dev_en\Adafruit GFX Library\glcdfont.c`
