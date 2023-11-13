@@ -18,13 +18,10 @@ Chaque capteur possède un nom et un identifiant. Le nom est court, il correspon
 * Le nom (device ID): E10
 * Le token: 88D89E9EF0C8
 
-### Esp32
+### Esp32 / PCB
 
-Le Module Air V2 est basé sur la board "ESP32 DevKit C" avec 38 pins de chez Espressif. Il s'agit d'une devkit basée sur le module "ESP-WROOM-32".
-
-Lien vers la page du kit sur [Espressif](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/hw-reference/esp32/get-started-devkitc.html).
-
-Lien vers la page de la footprint du kit (à tester sur Kikad) sur [SnapEda](https://www.snapeda.com/parts/ESP32-DEVKITC/Espressif%20Systems/view-part/?ref=search&t=ESP32%20devkitc)
+Le Module Air V2 est basé sur le micro contrôleur "ESP32-WROOM32-E" de chez Espressif. 
+Vous trouverez le schéma du circuit imprimé ici [ici](https://oshwlab.com/pvuarambon/moduleair_mini_wifi)
 
 ### Ecrans LED
 
