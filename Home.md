@@ -23,6 +23,10 @@ Chaque capteur possède un nom et un identifiant. Le nom est court, il correspon
 Le Module Air V2 est basé sur le micro contrôleur "ESP32-WROOM32-E" de chez Espressif. 
 Vous trouverez le schéma du circuit imprimé ici [ici](https://oshwlab.com/pvuarambon/moduleair_mini_wifi)
 
+### Boîtier impression 3D
+
+Le boîtier pour le capteur se trouve [ici](https://www.printables.com/fr/model/646210-moduleair-mini). Il peut être facilement imprimé en PLA. 
+
 ### Ecrans LED
 
 Il est possible d'installer deux écrans pour le ModuleAir. A noter que la version la plus récente du capteur utilise l'écran P.5
