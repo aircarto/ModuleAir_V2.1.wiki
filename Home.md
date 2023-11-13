@@ -28,7 +28,7 @@ Lien vers la page de la footprint du kit (à tester sur Kikad) sur [SnapEda](htt
 
 ### Ecrans LED
 
-Il est possible d'installer deux écrans pour le ModuleAir:
+Il est possible d'installer deux écrans pour le ModuleAir. A noter que la version la plus récente du capteur utilise l'écran P.5
 
 |Pixels| taille led | taille module |
 |---|---|---|
