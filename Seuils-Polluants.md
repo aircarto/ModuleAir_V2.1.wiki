@@ -1,3 +1,5 @@
+Les seuils pour les PM sont issus des "Valeurs repères d’aide à la gestion pour les particules dans l’air intérieur" publiées par [le haut conseil de santé publique](https://www.hcsp.fr/Explore.cgi/avisrapportsdomaine?clefr=385).
+
 |PM1 & pm2.5 | Message | couleur  | 
 |---|---|---|
 |  <10 μg/m3 |  BON | VERT  |
