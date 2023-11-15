@@ -14,6 +14,7 @@ Les seuils pour les PM sont issus des "Valeurs repères d’aide à la gestion p
 |  entre 30 μg/m3 et 75 μg/m3 | DEGRADE  |  ORANGE | 
 |  >75 μg/m3 | MAUVAIS  | ROUGE  |
 
+Les seuils pour le CO2 sont issus des "Avis relatif à la mesure du dioxyde de carbone dans l’air intérieur des établissements recevant du public" publiées par [le haut conseil de santé publique](https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=1154).
 
 |CO2 | Message | couleur  | 
 |---|---|---|
